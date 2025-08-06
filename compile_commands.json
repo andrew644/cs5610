@@ -1,0 +1,30 @@
+[
+  {
+    "arguments": [
+      "/nix/store/b21g1vp3b7cdwxn7hyn5bppbckz9fm3h-gcc-wrapper-14.2.1.20250322/bin/g++",
+      "-Ics5610.p",
+      "-I.",
+      "-I..",
+      "-I../include",
+      "-I../lib/glad/include/glad",
+      "-I/nix/store/72n8sv6y88ryi34wakvy3yk1i863k7g5-glfw-3.4/include",
+      "-I/nix/store/akn28bf4vh2q3p2czwkm37acmf33bvgd-libglvnd-1.7.0-dev/include",
+      "-I/nix/store/6f1c4fadzflp7ra2qpg3965f2fr9w2fg-assimp-5.4.3-dev/include",
+      "-fdiagnostics-color=always",
+      "-D_GLIBCXX_ASSERTIONS=1",
+      "-D_FILE_OFFSET_BITS=64",
+      "-Wall",
+      "-Winvalid-pch",
+      "-std=c++20",
+      "-O0",
+      "-g",
+      "-c",
+      "-o",
+      "cs5610.p/src_main.cpp.o",
+      "../src/main.cpp"
+    ],
+    "directory": "/home/andrew/repos/cs5610/build",
+    "file": "/home/andrew/repos/cs5610/src/main.cpp",
+    "output": "/home/andrew/repos/cs5610/build/cs5610.p/src_main.cpp.o"
+  }
+]

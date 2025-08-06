@@ -1,3 +1,4 @@
 .zig-cache/
 zig-out/
 cs5610site/
+.cache/

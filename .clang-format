@@ -1,0 +1,6 @@
+---
+BasedOnStyle: WebKit
+BreakBeforeBraces: Attach
+Standard: c++17
+TabWidth: 4
+UseTab: Always

@@ -1,25 +1,27 @@
 { pkgs ? import <nixpkgs> {} }:
 
-pkgs.mkShell {
+pkgs.stdenv.mkDerivation {
+  name = "cs5610-devshell";
+
+  nativeBuildInputs = with pkgs; [
+    gcc14
+    meson ninja pkg-config
+  ];
+
   buildInputs = with pkgs; [
     glfw
-    pkg-config   # For resolving library paths
-	cglm #math lib
-
-	# asset import lib
-	assimp
-
-    # Required system libraries
+    assimp
     libGL
     xorg.libX11
     xorg.libXrandr
-    xorg.libXinerama
     xorg.libXi
     xorg.libXxf86vm
     xorg.libXcursor
-
-    # Standard Linux libs (usually provided by glibc)
-    glibc
+    glm
   ];
+
+  shellHook = ''
+    echo "Entering development shell with GCC 14 and complete headers"
+  '';
 }
 
