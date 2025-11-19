@@ -1,6 +1,8 @@
 
+// This has to be included first
 // clang-format off
 #include <lib/glad/include/glad/glad.h>
+// clang-format on
 #include <GLFW/glfw3.h>
 #include <assimp/cimport.h>
 #include <assimp/postprocess.h>
@@ -10,7 +12,6 @@
 #include <iostream>
 #include <sstream>
 #include <vector>
-// clang-format on
 
 // --- Global State ---
 int window_width = 1024;
